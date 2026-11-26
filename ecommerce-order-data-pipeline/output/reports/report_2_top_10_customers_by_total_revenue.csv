@@ -1,0 +1,11 @@
+customer_id,customer_name,country,customer_segment,total_order_count,fulfilled_order_count,total_units_purchased,total_revenue,total_profit,avg_order_value,last_order_date
+CUST-0078,Lucas Muller,Germany,VIP,8,7,29,4701.11,2246.61,671.59,2026-11-24
+CUST-0034,Aarav Davis,United Kingdom,Corporate,7,5,24,4055.68,1641.68,811.14,2026-11-15
+CUST-0056,Ethan Miller,United States,Small Business,6,6,17,4022.31,1627.31,670.38,2026-11-10
+CUST-0068,Mason Sharma,Canada,VIP,7,7,21,3907.82,1909.82,558.26,2026-11-22
+CUST-0074,Maya Johnson,United States,Consumer,9,9,32,3800.61,1799.61,422.29,2026-11-16
+CUST-0018,Kabir Garcia,Canada,VIP,10,9,35,3768.65,1791.65,418.74,2026-11-22
+CUST-0045,Priya Johnson,India,Small Business,8,7,27,3664.46,1803.46,523.49,2026-11-06
+CUST-0089,Ethan Johnson,India,Consumer,9,8,29,3523.31,1794.81,440.41,2026-11-22
+CUST-0088,Ananya Williams,India,Consumer,8,7,23,3279.9,1599.9,468.56,2026-11-18
+CUST-0015,Maya Muller,India,VIP,4,4,13,3240.65,1451.65,810.16,2026-11-23

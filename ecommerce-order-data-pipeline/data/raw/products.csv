@@ -1,0 +1,13 @@
+product_id,product_name,category,sub_category,unit_price,unit_cost
+PROD-1001,Wireless Noise-Cancelling Headphones,Electronics,Audio,199.99,95.00
+PROD-1002,Mechanical Gaming Keyboard,Electronics,Peripherals,129.50,58.00
+PROD-1003,4K USB-C Monitor 27-inch,Electronics,Displays,379.00,210.00
+PROD-1004,Ergonomic Mesh Office Chair,Furniture,Seating,289.00,140.00
+PROD-1005,Standing Desk Converter,Furniture,Desks,165.00,78.00
+PROD-1006,Insulated Stainless Water Bottle,Lifestyle,Drinkware,29.99,9.50
+PROD-1007,Smart Fitness Watch,Electronics,Wearables,249.00,115.00
+PROD-1008,Minimalist Leather Backpack,Accessories,Bags,119.00,48.00
+PROD-1009,USB-C Multiport Hub,Electronics,Peripherals,49.99,18.00
+PROD-1010,Ceramic Pour-Over Coffee Set,Home & Kitchen,Coffee,54.00,20.00
+PROD-1011,LED Desk Lamp with Wireless Charger,Home & Kitchen,Lighting,64.50,24.00
+PROD-1012,Running Shoes Pro,Apparel,Footwear,139.00,55.00

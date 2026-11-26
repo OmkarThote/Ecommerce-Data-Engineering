@@ -1,0 +1,21 @@
+country,customer_segment,customer_count,total_orders,total_revenue,avg_order_value
+Canada,VIP,8,45,19143.12,563.03
+India,Consumer,8,38,14296.33,476.54
+India,Small Business,7,45,13653.11,369.0
+India,VIP,7,37,13646.88,454.9
+United States,Consumer,10,47,13561.14,366.52
+Canada,Consumer,7,43,12419.09,413.97
+United Kingdom,VIP,7,33,12232.05,556.0
+Germany,VIP,6,40,11682.58,507.94
+United States,Small Business,5,29,9266.62,402.9
+United Kingdom,Corporate,4,23,8216.67,456.48
+United Kingdom,Small Business,5,22,7646.19,477.89
+United States,Corporate,7,32,7216.63,400.92
+United States,VIP,6,30,5967.06,331.5
+Canada,Corporate,6,20,5939.87,349.4
+Germany,Small Business,6,24,5838.08,343.42
+United Kingdom,Consumer,6,30,5725.96,286.3
+Germany,Corporate,6,24,5299.97,311.76
+Germany,Consumer,3,15,4717.61,393.13
+Canada,Small Business,3,17,3141.51,392.69
+India,Corporate,2,6,2145.15,429.03

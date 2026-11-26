@@ -1,0 +1,85 @@
+AWSTemplateFormatVersion: '2010-09-19'
+Transform: AWS::Serverless-2016-10-31
+Description: >
+  End-to-End E-Commerce Data Engineering Pipeline
+  Provisions Raw & Curated S3 buckets and an S3-triggered Lambda orchestrator.
+
+Parameters:
+  RawBucketName:
+    Type: String
+    Default: ecommerce-raw-data-bucket
+  CuratedBucketName:
+    Type: String
+    Default: ecommerce-curated-data-bucket
+  GlueJobName:
+    Type: String
+    Default: ecommerce-order-etl-job
+
+Resources:
+  RawDataBucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      BucketName: !Ref RawBucketName
+      VersioningConfiguration:
+        Status: Enabled
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+
+  CuratedDataBucket:
+    Type: AWS::S3::Bucket
+    Properties:
+      BucketName: !Ref CuratedBucketName
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+
+  S3TriggerLambda:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: ecommerce-s3-etl-trigger
+      CodeUri: ../src/
+      Handler: lambda_fn.s3_trigger_handler.lambda_handler
+      Runtime: python3.12
+      Timeout: 60
+      MemorySize: 256
+      Environment:
+        Variables:
+          RAW_S3_BUCKET: !Ref RawBucketName
+          CURATED_S3_BUCKET: !Ref CuratedBucketName
+          SPARK_JOB_TRIGGER_MODE: glue
+          GLUE_JOB_NAME: !Ref GlueJobName
+      Policies:
+        - S3ReadPolicy:
+            BucketName: !Ref RawBucketName
+        - Statement:
+            - Effect: Allow
+              Action:
+                - glue:StartJobRun
+                - glue:GetJobRun
+              Resource: !Sub arn:aws:glue:${AWS::Region}:${AWS::AccountId}:job/${GlueJobName}
+      Events:
+        RawOrderUploadEvent:
+          Type: S3
+          Properties:
+            Bucket: !Ref RawDataBucket
+            Events: s3:ObjectCreated:*
+            Filter:
+              S3Key:
+                Rules:
+                  - Name: prefix
+                    Value: raw/
+                  - Name: suffix
+                    Value: .csv
+
+Outputs:
+  RawBucketArn:
+    Value: !GetAtt RawDataBucket.Arn
+  CuratedBucketArn:
+    Value: !GetAtt CuratedDataBucket.Arn
+  TriggerLambdaArn:
+    Value: !GetAtt S3TriggerLambda.Arn

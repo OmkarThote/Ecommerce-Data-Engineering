@@ -1,0 +1,81 @@
+customer_id,customer_name,email,country,city,segment,signup_date
+CUST-0001,Aarav Wilson,aarav.wilson.1@example.com,United States,Austin,Corporate,2024-10-08
+CUST-0002,Emma Muller,emma.muller.2@example.com,Canada,Toronto,Small Business,2025-07-12
+CUST-0003,Aarav Patel,aarav.patel.3@example.com,United States,Austin,Consumer,2024-08-11
+CUST-0004,Sophia Wilson,sophia.wilson.4@example.com,Germany,Munich,Corporate,2025-07-12
+CUST-0005,Maya Verma,maya.verma.5@example.com,India,Pune,Small Business,2024-01-07
+CUST-0006,Maya Johnson,maya.johnson.6@example.com,United Kingdom,Manchester,Consumer,2024-08-08
+CUST-0007,Ananya Patel,ananya.patel.7@example.com,United States,Seattle,VIP,2025-01-02
+CUST-0008,Isabella Smith,isabella.smith.8@example.com,United States,Chicago,Consumer,2024-05-07
+CUST-0009,Rohan Taylor,rohan.taylor.9@example.com,Germany,Hamburg,VIP,2025-10-05
+CUST-0010,Sophia Wilson,sophia.wilson.10@example.com,Germany,Berlin,Corporate,2024-03-12
+CUST-0011,Liam Taylor,liam.taylor.11@example.com,United Kingdom,London,Small Business,2024-08-26
+CUST-0012,Isabella Muller,isabella.muller.12@example.com,United Kingdom,London,VIP,2025-01-08
+CUST-0013,Sophia Muller,sophia.muller.13@example.com,United Kingdom,Edinburgh,Consumer,2024-09-30
+CUST-0014,Olivia Smith,olivia.smith.14@example.com,Germany,Berlin,Small Business,2024-09-07
+CUST-0015, Maya Muller ,maya.muller.15@example.com,India,Pune,VIP,2025-07-24
+CUST-0016,Ethan Taylor,ethan.taylor.16@example.com,United States,Seattle,Small Business,2024-02-02
+CUST-0017,Liam Williams,liam.williams.17@example.com,United Kingdom,Edinburgh,VIP,2025-08-03
+CUST-0018,Kabir Garcia,kabir.garcia.18@example.com,Canada,Toronto,VIP,2025-04-14
+CUST-0019,Ethan Wilson,ethan.wilson.19@example.com,Canada,Montreal,VIP,2025-07-28
+CUST-0020,Mason Davis,mason.davis.20@example.com,Germany,Munich,Corporate,2025-02-12
+CUST-0021,Kabir Patel,kabir.patel.21@example.com,Canada,Toronto,Corporate,2024-02-18
+CUST-0022,Mason Davis,mason.davis.22@example.com,Canada,Vancouver,Small Business,2024-03-06
+CUST-0023,Isabella Smith,isabella.smith.23@example.com,Germany,Hamburg,Consumer,2024-09-14
+CUST-0024,Maya Verma,maya.verma.24@example.com,United States,New York,VIP,2024-12-14
+CUST-0025,Olivia Nair,olivia.nair.25@example.com,India,Mumbai,Corporate,2024-01-04
+CUST-0026,Emma Taylor,emma.taylor.26@example.com,Germany,Munich,Corporate,2025-10-02
+CUST-0027,Chloe Verma,chloe.verma.27@example.com,Canada,Montreal,Consumer,2024-06-14
+CUST-0028,Lucas Nair,lucas.nair.28@example.com,Germany,Berlin,VIP,2024-01-20
+CUST-0029,Ethan Sharma,ethan.sharma.29@example.com,United Kingdom,Edinburgh,Consumer,2024-09-03
+CUST-0030, Kabir Taylor ,kabir.taylor.30@example.com,United States,San Jose,Corporate,2024-03-11
+CUST-0031,Kabir Smith,kabir.smith.31@example.com,Canada,Vancouver,Small Business,2024-06-18
+CUST-0032,Sophia Wilson,sophia.wilson.32@example.com,Canada,Vancouver,VIP,2024-11-15
+CUST-0033,Isabella Patel,isabella.patel.33@example.com,India,Pune,Consumer,2024-09-10
+CUST-0034,Aarav Davis,aarav.davis.34@example.com,United Kingdom,London,Corporate,2025-07-21
+CUST-0035,Liam Wilson,liam.wilson.35@example.com,United States,New York,Corporate,2025-10-08
+CUST-0036,Priya Taylor,priya.taylor.36@example.com,United States,New York,Corporate,2024-12-04
+CUST-0037,Kabir Williams,kabir.williams.37@example.com,United Kingdom,London,Small Business,2025-07-06
+CUST-0038,Kabir Verma,kabir.verma.38@example.com,Canada,Toronto,Consumer,2025-02-20
+CUST-0039,Mason Miller,mason.miller.39@example.com,United States,Chicago,Small Business,2025-03-09
+CUST-0040,Emma Sharma,emma.sharma.40@example.com,United States,Seattle,Consumer,2025-02-16
+CUST-0041,Sophia Williams,sophia.williams.41@example.com,Canada,Vancouver,Corporate,2025-07-03
+CUST-0042,Olivia Brown,olivia.brown.42@example.com,India,Pune,Consumer,2025-04-18
+CUST-0043,Emma Sharma,emma.sharma.43@example.com,India,Bengaluru,Consumer,2025-07-07
+CUST-0044,Olivia Garcia,olivia.garcia.44@example.com,Canada,Vancouver,Corporate,2025-05-12
+CUST-0045, Priya Johnson ,priya.johnson.45@example.com,India,Bengaluru,Small Business,2025-01-23
+CUST-0046,Isabella Brown,isabella.brown.46@example.com,United Kingdom,Edinburgh,Small Business,2025-03-09
+CUST-0047,Sophia Brown,sophia.brown.47@example.com,Canada,Toronto,Consumer,2024-08-10
+CUST-0048,Priya Sharma,priya.sharma.48@example.com,United Kingdom,Manchester,Corporate,2025-08-21
+CUST-0049,Liam Taylor,liam.taylor.49@example.com,United States,New York,Consumer,2024-07-09
+CUST-0050,Ananya Patel,ananya.patel.50@example.com,Canada,Toronto,Consumer,2025-08-06
+CUST-0051,Liam Garcia,liam.garcia.51@example.com,Germany,Hamburg,VIP,2025-08-20
+CUST-0052,Sophia Muller,sophia.muller.52@example.com,United Kingdom,London,VIP,2024-11-17
+CUST-0053,Noah Muller,noah.muller.53@example.com,India,Hyderabad,VIP,2024-11-03
+CUST-0054,Aarav Nair,aarav.nair.54@example.com,United States,San Jose,Consumer,2025-09-28
+CUST-0055,Sophia Smith,sophia.smith.55@example.com,United States,Austin,VIP,2024-09-28
+CUST-0056,Ethan Miller,ethan.miller.56@example.com,United States,Austin,Small Business,2024-10-18
+CUST-0057,Rohan Davis,rohan.davis.57@example.com,Germany,Berlin,VIP,2025-06-25
+CUST-0058,Noah Brown,noah.brown.58@example.com,United States,New York,Corporate,2024-04-28
+CUST-0059,Rohan Davis,rohan.davis.59@example.com,United Kingdom,Edinburgh,VIP,2024-08-03
+CUST-0060, Maya Smith ,maya.smith.60@example.com,Canada,Vancouver,Consumer,2025-05-15
+CUST-0061,Mason Taylor,mason.taylor.61@example.com,United States,New York,Consumer,2024-10-10
+CUST-0062,Noah Muller,noah.muller.62@example.com,United Kingdom,London,Small Business,2024-09-25
+CUST-0063,Mason Smith,mason.smith.63@example.com,Germany,Berlin,Consumer,2024-01-10
+CUST-0064,Priya Taylor,priya.taylor.64@example.com,Canada,Montreal,Corporate,2025-01-13
+CUST-0065,Noah Sharma,noah.sharma.65@example.com,India,Mumbai,Consumer,2024-11-11
+CUST-0066,Sophia Muller,sophia.muller.66@example.com,United Kingdom,Edinburgh,Consumer,2024-09-12
+CUST-0067,Mason Davis,mason.davis.67@example.com,United Kingdom,London,Corporate,2024-06-07
+CUST-0068,Mason Sharma,mason.sharma.68@example.com,Canada,Montreal,VIP,2024-07-02
+CUST-0069,Ethan Brown,ethan.brown.69@example.com,India,Bengaluru,Small Business,2024-06-12
+CUST-0070,Kabir Williams,kabir.williams.70@example.com,United States,Chicago,VIP,2024-07-23
+CUST-0071,Ethan Williams,ethan.williams.71@example.com,United Kingdom,Edinburgh,Corporate,2024-01-25
+CUST-0072,Lucas Brown,lucas.brown.72@example.com,India,Mumbai,VIP,2024-03-12
+CUST-0073,Ananya Muller,ananya.muller.73@example.com,Germany,Munich,Consumer,2025-07-03
+CUST-0074,Maya Johnson,maya.johnson.74@example.com,United States,Seattle,Consumer,2025-08-17
+CUST-0075, Mason Miller ,mason.miller.75@example.com,United States,Chicago,Consumer,2024-11-17
+CUST-0076,Sophia Brown,sophia.brown.76@example.com,India,Hyderabad,Consumer,2024-02-15
+CUST-0077,Sophia Miller,sophia.miller.77@example.com,Germany,Berlin,VIP,2025-03-17
+CUST-0078,Lucas Muller,lucas.muller.78@example.com,Germany,Hamburg,VIP,2024-05-07
+CUST-0079,Rohan Muller,rohan.muller.79@example.com,Germany,Munich,Small Business,2025-02-22
+CUST-0080,Noah Williams,noah.williams.80@example.com,United Kingdom,Edinburgh,Small Business,2025-03-06
